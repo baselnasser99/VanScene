@@ -34,7 +34,7 @@ VanScene turns the Vancouver Police Department's open crime data into a map you 
 
 ## What I've built
 
-VanScene started as my team's entry to the Build Trilemma Datathon 2026 (see [Credits](#credits)). Since the datathon I've kept building it, and most of the app as it is today is my work. To see where it started, the team's [60-second demo](https://youtu.be/DbSOYitXOZY) shows VanScene as it was presented at the datathon, before these changes:
+VanScene was built by Crimes Against Humanity, the team that won the Build Trilemma Datathon 2026 (see [Credits](#credits)). I joined the team after the event and have kept building it since, and most of the app as it is today is my work. To see where it started, the team's [60-second demo](https://youtu.be/DbSOYitXOZY) shows VanScene as it was presented at the datathon, before these changes:
 
 - **The map:** clearer colours and labels, smooth zooming that follows the scroll wheel, a green-to-red heat map that redraws as you zoom so hotspots split and merge, and a calm dark mode.
 - **The look:** a frosted sidebar that slides away, the Fold logo, and raised search and filter fields.
@@ -195,4 +195,4 @@ VanScene is an informational and educational project built for the Build Trilemm
 
 ## Credits
 
-VanScene began as **Crimes Against Humanity**'s entry to the Build Trilemma Datathon 2026, built with [Yazid Nasser](https://github.com/YazidNasser), [Hsu-An Lin](https://github.com/githuboy724) and [Parneet Singh](https://github.com/Parneet190). The team's repository is [YazidNasser/VanScene](https://github.com/YazidNasser/VanScene); this one is my own copy and stays in step with it. The problem and data evidence we wrote for the datathon is in [`docs/datathon.md`](docs/datathon.md).
+VanScene was built by **Crimes Against Humanity** for the Build Trilemma Datathon 2026, where it won: [Yazid Nasser](https://github.com/YazidNasser), [Hsu-An Lin](https://github.com/githuboy724) and [Parneet Singh](https://github.com/Parneet190). I joined the team after the event. The team's repository is [YazidNasser/VanScene](https://github.com/YazidNasser/VanScene); this one is my own copy and stays in step with it. The problem and data evidence we wrote for the datathon is in [`docs/datathon.md`](docs/datathon.md).

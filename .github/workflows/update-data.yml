@@ -21,8 +21,9 @@ concurrency:
 
 jobs:
   update:
-    # Only on the main repo: forks get this schedule too, and their own data commit then clashes with the main repo's
-    if: github.repository == 'YazidNasser/VanScene'
+    # Only on the team repo and baselnasser99's copy: other forks get this schedule too, and their own data commit then
+    # clashes with the team repo's. The two allowed repos build the same file from the same VPD data, so theirs merge cleanly.
+    if: github.repository == 'YazidNasser/VanScene' || github.repository == 'baselnasser99/VanScene'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:
